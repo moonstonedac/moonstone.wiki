@@ -10,6 +10,5 @@ On a 64bit Ubuntu 6.04 LTS machine:
 8. cmake ..
 9. make
 
-https://github.com/moonstonedac/moonstone/wiki/How-to-build-from-source/_edit#
-sudo apt-get install git libboost-all-dev cmake g++ libdb++-dev libssl-dev libncurses-dev libreadline-dev doxygen autoconf
-https://github.com/moonstonedac/moonstone/wiki/How-to-build-from-source/_edit#
+
+    sudo apt-get install git libboost-all-dev cmake g++ libdb++-dev libssl-dev libncurses-dev libreadline-dev doxygen autoconf
