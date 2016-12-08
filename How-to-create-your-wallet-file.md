@@ -16,3 +16,8 @@
 
 **Since you now have a password encrypted wallet, you will need to unlock it if you want to use it**  
 `unlock yourpassword`
+
+**You can now get your own brain key, private key, public key**  
+`suggest_brain_key`
+
+Make sure you store the private key somewhere safe. You can share the public key to someone who is willing to create an account for you.
