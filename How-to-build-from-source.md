@@ -1,4 +1,4 @@
-On a 64bit Ubuntu 16.04 LTS machine:
+**On a 64bit Ubuntu 16.04 LTS machine:**
 
 `sudo apt-get update`  
 
@@ -18,3 +18,6 @@ On a 64bit Ubuntu 16.04 LTS machine:
 
 `make`  
 
+**Create a folder to store the executalbles**
+
+`mkdir ~/livenode`
