@@ -1,4 +1,4 @@
-On a 64bit Ubuntu 6.04 LTS machine:
+On a 64bit Ubuntu 16.04 LTS machine:
 
 1. sudo apt-get update
 2. sudo apt-get upgrade
