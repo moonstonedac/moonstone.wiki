@@ -4,7 +4,7 @@ sudo apt-get update
 
 sudo apt-get upgrade
 
-sudo apt-get install git libboost-all-dev cmake g++ libdb++-dev libssl-dev libncurses-dev libreadline-dev doxygen autoconf
+`sudo apt-get install git libboost-all-dev cmake g++ libdb++-dev libssl-dev libncurses-dev libreadline-dev doxygen autoconf`
 
 git clone https://github.com/moonstonedac/moonstone
 
