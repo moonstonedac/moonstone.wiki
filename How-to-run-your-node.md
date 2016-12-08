@@ -1,4 +1,4 @@
-**After building your source code**
+**After building your source code**  
 `cd ~/livenode`  
 `./witness_node`
 
