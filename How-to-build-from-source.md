@@ -1,4 +1,4 @@
-**On a 64bit Ubuntu 16.04 LTS machine:**
+**On a 64bit Ubuntu 16.04 LTS machine:**  
 `sudo apt-get update`
 `sudo apt-get upgrade`
 `sudo apt-get install git libboost-all-dev cmake g++ libdb++-dev libssl-dev libncurses-dev libreadline-dev doxygen autoconf`
