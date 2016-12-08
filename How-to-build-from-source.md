@@ -14,3 +14,4 @@
 `cp ./programs/witness_node/witness_node ~/livenode`  
 `cp ./programs/cli_wallet/cli_wallet ~/livenode`  
 `cd ~/livenode`
+**You are now in the livenode folder where you can run your node and your wallet**
