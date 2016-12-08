@@ -17,3 +17,4 @@ On a 64bit Ubuntu 16.04 LTS machine:
 `cmake ..`  
 
 `make`  
+
