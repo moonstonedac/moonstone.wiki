@@ -8,6 +8,7 @@
 `cd build`  
 `cmake ..`  
 `make`  
+
 **Create a folder to store the executables**  
 `mkdir ~/livenode`  
 **Copy the executables to the new folder**  
