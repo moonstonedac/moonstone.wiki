@@ -21,3 +21,7 @@
 **Create a folder to store the executalbles**
 
 `mkdir ~/livenode`
+
+**Copy the executables to the new folder**
+`cp ./programs/witness_node/witness_node ~/livenode`
+`cp ./programs/cli_wallet/cli_wallet ~/livenode`
