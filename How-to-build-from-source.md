@@ -4,8 +4,8 @@ On a 64bit Ubuntu 6.04 LTS machine:
 2. sudo apt-get upgrade
 3. sudo apt-get install git libboost-all-dev cmake g++ libdb++-dev libssl-dev libncurses-dev libreadline-dev doxygen autoconf
 4. git clone https://github.com/moonstonedac/moonstone
-
-5. mkdir build
-6. cd build
-7. cmake ..
-8. make
+5. cd moonstone
+6. mkdir build
+7. cd build
+8. cmake ..
+9. make
