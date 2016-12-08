@@ -20,4 +20,4 @@
 **You can now get your own brain key, private key, public key**  
 `suggest_brain_key`
 
-Make sure you store the private key somewhere safe. You can share the public key to someone who is willing to create an account for you.
+**Make sure you store the private key somewhere safe. You can share the public key to someone who is willing to create an account for you.**
