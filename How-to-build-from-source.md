@@ -9,6 +9,3 @@ On a 64bit Ubuntu 6.04 LTS machine:
 7. cd build
 8. cmake ..
 9. make
-
-
-    sudo apt-get install git libboost-all-dev cmake g++ libdb++-dev libssl-dev libncurses-dev libreadline-dev doxygen autoconf
