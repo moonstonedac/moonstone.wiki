@@ -25,4 +25,4 @@
 `dump_private_keys`  
 **and take note the private key of the witness signing key**  
 
-You now need to edit the config.ini and change the witness-id and private-key and restart your node to start mining.
+**You now need to edit the config.ini and change the witness-id and private-key and restart your node to start mining.**
