@@ -1,0 +1,11 @@
+On a 64bit Ubuntu 6.04 LTS machine:
+
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install git libboost-all-dev cmake g++ libdb++-dev libssl-dev libncurses-dev libreadline-dev doxygen autoconf
+git clone https://github.com/moonstonedac/moonstone
+
+mkdir build
+cd build
+cmake ..
+make
